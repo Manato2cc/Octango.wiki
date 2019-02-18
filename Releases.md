@@ -1,4 +1,7 @@
 # Version 0.0.1(Snoopy)
+
+[Download Link](https://github.com/Manato2cc/Octango/blob/master/app/build/outputs/apk/debug/app-debug.apk?raw=true)
+
 ## Summary
 This is the first version.
 
